@@ -1,0 +1,57 @@
+/* ===== VIOLET THEME (default) ===== */
+.theme-midnight {
+  --accent: #7c3aed;
+  --accent-hover: #6d28d9;
+  --accent-glow: rgba(124, 58, 237, 0.28);
+  --accent-soft: rgba(124, 58, 237, 0.1);
+  --bg: #07060d;
+  --bg-2: #0d0b17;
+  --bg-3: #131020;
+  --surface: #1a1628;
+  --surface-2: #221d35;
+  --border: rgba(124, 58, 237, 0.15);
+  --border-soft: rgba(255,255,255,0.05);
+  --text: #ede9f8;
+  --text-muted: #8b7faa;
+  --text-dim: #4a4268;
+}
+
+/* ===== EMERALD THEME ===== */
+.theme-emerald {
+  --accent: #10b981;
+  --accent-hover: #059669;
+  --accent-glow: rgba(16, 185, 129, 0.25);
+  --accent-soft: rgba(16, 185, 129, 0.1);
+  --bg: #061a12;
+  --bg-2: #0a2218;
+  --bg-3: #0d2b1e;
+  --surface: #113524;
+  --surface-2: #164030;
+  --border: rgba(16, 185, 129, 0.15);
+  --border-soft: rgba(255,255,255,0.05);
+  --text: #e8f5f0;
+  --text-muted: #6aab8a;
+  --text-dim: #3a6a50;
+}
+
+/* ===== SOLARIZED THEME ===== */
+.theme-solarized {
+  --accent: #d4a017;
+  --accent-hover: #b8880f;
+  --accent-glow: rgba(212, 160, 23, 0.25);
+  --accent-soft: rgba(212, 160, 23, 0.1);
+  --bg: #1c1710;
+  --bg-2: #231e14;
+  --bg-3: #2a2418;
+  --surface: #332d1e;
+  --surface-2: #3d3624;
+  --border: rgba(212, 160, 23, 0.15);
+  --border-soft: rgba(255,255,255,0.05);
+  --text: #f5edd8;
+  --text-muted: #a89060;
+  --text-dim: #6a5a38;
+}
+
+.theme-midnight, .theme-emerald, .theme-solarized {
+  transition: background-color 0.3s, color 0.3s;
+}
